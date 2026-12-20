@@ -1,4 +1,4 @@
-[![TulipFarm: AI agents, shared tables and human approvals. Order assistant overview.](https://raw.githubusercontent.com/TulipFarm/tulipfarm/main/.github/readme/social.png)](https://github.com/TulipFarm/tulipfarm)
+[![TulipFarm: AI agents, shared tables and human approvals. Sales Assistant proposes a draft for review.](https://raw.githubusercontent.com/TulipFarm/tulipfarm/main/.github/readme/social.png)](https://github.com/TulipFarm/tulipfarm)
 
 **[View the source code](https://github.com/TulipFarm/tulipfarm)** · [Explore the documentation](https://tulipfarm.ai/docs/) · [Try TulipFarm Cloud](https://tulipfarm.ai/)
 
@@ -12,9 +12,9 @@ export PATH="$HOME/.local/bin:$PATH"
 tulipfarm web
 ```
 
-Ask your order assistant to check a return against your policy and draft a reply for your review.
+Sales Assistant finds an overdue lead and drafts a follow-up about pricing for 25 seats. Approve the draft to save it to Leads. No email is sent.
 
-[![A walkthrough of the TulipFarm workspace showing chat, contacts, project files, and the order assistant.](https://raw.githubusercontent.com/TulipFarm/tulipfarm/main/.github/readme/tour.gif)](https://github.com/TulipFarm/tulipfarm)
+[![Sales Assistant finds an overdue lead, drafts a follow-up about pricing for 25 seats and saves it to Leads after approval, without sending an email.](https://raw.githubusercontent.com/TulipFarm/tulipfarm/main/.github/readme/tour.gif)](https://github.com/TulipFarm/tulipfarm)
 
 ## Explore the projects
 
