@@ -4,7 +4,7 @@
 
 ## Get started with TulipFarm
 
-Run locally on macOS or Linux with Docker:
+Run locally on macOS or Linux with Docker · [MIT License](https://github.com/TulipFarm/tulipfarm/blob/main/LICENSE)
 
 ```sh
 curl -fsSL https://tulipfarm.ai/install.sh | sh
